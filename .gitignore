@@ -1,0 +1,21 @@
+# Python & Virtual Environment
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter Notebook Cache
+.ipynb_checkpoints/
+
+# Datasets and Heavy Archives
+data/*
+!data/.gitkeep
+*.zip
+
+# Compiled Models & Weights (Optional, remove if you want to push the 0.15MB INT8 file)
+models/*.pth
+models/*.pt
+
+# OS & IDE Files
+.DS_Store
+.vscode/
+.idea/
